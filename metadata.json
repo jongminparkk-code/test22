@@ -1,0 +1,6 @@
+{
+  "name": "세기다",
+  "description": "세비앙은 기획마케팅이 없으면 안된다 — 열 때마다 새로 만나는 오늘의 인사이트 3가지",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
