@@ -12,13 +12,13 @@ export function RetroHeader() {
           </h1>
         </div>
 
-        <div className="flex flex-col items-center gap-1 max-w-2xl">
-          <p className="text-[16px] sm:text-[18px] font-bold text-[#2C2C28] leading-snug text-balance">
+        <div className="flex flex-col items-center gap-1.5 max-w-2xl">
+          <p className="text-[17px] sm:text-[19px] font-bold text-[#2C2C28] tracking-tight leading-snug text-balance">
             세비앙은 기획마케팅이 이끈다
           </p>
-          <p className="text-[13px] sm:text-[14px] font-medium text-[#6E6D68] leading-relaxed text-balance">
+          <p className="text-[12.5px] sm:text-[14px] font-medium text-[#78756E] leading-relaxed text-balance">
             열 때마다 새로 만나는 오늘의 인사이트{' '}
-            <span className="font-bold text-[#DF2029]">3가지</span>
+            <span className="font-extrabold text-[#DF2029]">3가지</span>
           </p>
         </div>
       </div>
