@@ -59,6 +59,16 @@ function TypeIcon({ type }: { type: InsightType }) {
   }
 }
 
+const CATEGORY_BADGE_STYLES: Record<InsightCategory, string> = {
+  욕실업계: 'text-[#1E5670] border-[#1E5670]/25',
+  시니어업계: 'text-[#B45309] border-[#B45309]/25',
+  살균수전: 'text-[#0F766E] border-[#0F766E]/25',
+  리빙케어: 'text-[#3D6B58] border-[#3D6B58]/25',
+  '브랜딩·마케팅': 'text-[#DF2029] border-[#DF2029]/25',
+  영업전략: 'text-[#3730A3] border-[#3730A3]/25',
+  'AI 활용 팁': 'text-[#7E22CE] border-[#7E22CE]/25',
+};
+
 export function InsightCard({ item, animationDelayMs = 0 }: InsightCardProps) {
   const [imgSrc, setImgSrc] = useState<string>(item.imageUrl);
   const [fallbackAttempted, setFallbackAttempted] = useState<boolean>(false);
@@ -111,8 +121,10 @@ export function InsightCard({ item, animationDelayMs = 0 }: InsightCardProps) {
           </div>
         )}
 
-        {/* Top-left Category Badge (aligned with insight content) */}
-        <span className="absolute top-3 left-3 inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-semibold bg-[#FFFFFF]/95 text-[#2C2C28] border border-[#E6E2D8] shadow-xs">
+        {/* Top-left Category Badge (distinct color per category) */}
+        <span
+          className={`absolute top-3 left-3 inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-bold bg-[#FFFFFF]/95 border shadow-xs ${CATEGORY_BADGE_STYLES[item.category]}`}
+        >
           {item.category}
         </span>
       </div>

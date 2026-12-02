@@ -12,9 +12,15 @@ export function RetroHeader() {
           </h1>
         </div>
 
-        <p className="text-sm sm:text-base font-medium text-[#2C2C28] max-w-2xl leading-relaxed text-balance">
-          세비앙은 기획마케팅이 이끈다 — 열 때마다 새로 만나는 오늘의 인사이트 3가지
-        </p>
+        <div className="flex flex-col items-center gap-1 max-w-2xl">
+          <p className="text-[16px] sm:text-[18px] font-bold text-[#2C2C28] leading-snug text-balance">
+            세비앙은 기획마케팅이 이끈다
+          </p>
+          <p className="text-[13px] sm:text-[14px] font-medium text-[#6E6D68] leading-relaxed text-balance">
+            열 때마다 새로 만나는 오늘의 인사이트{' '}
+            <span className="font-bold text-[#DF2029]">3가지</span>
+          </p>
+        </div>
       </div>
     </header>
   );
