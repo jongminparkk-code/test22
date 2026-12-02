@@ -33,6 +33,33 @@ export default function App() {
   );
 
   useEffect(() => {
+    const currentUrl = `${window.location.origin}${window.location.pathname}`;
+    const ogImageUrl = `${window.location.origin}/og-image.jpg`;
+
+    let canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+    if (!canonical) {
+      canonical = document.createElement('link');
+      canonical.rel = 'canonical';
+      document.head.appendChild(canonical);
+    }
+    canonical.href = currentUrl;
+
+    const setMeta = (attr: 'property' | 'name', key: string, value: string) => {
+      let meta = document.querySelector<HTMLMetaElement>(`meta[${attr}="${key}"]`);
+      if (!meta) {
+        meta = document.createElement('meta');
+        meta.setAttribute(attr, key);
+        document.head.appendChild(meta);
+      }
+      meta.content = value;
+    };
+
+    setMeta('property', 'og:url', currentUrl);
+    setMeta('property', 'og:image', ogImageUrl);
+    setMeta('name', 'twitter:image', ogImageUrl);
+  }, []);
+
+  useEffect(() => {
     let isMounted = true;
 
     async function init() {
