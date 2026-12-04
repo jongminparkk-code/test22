@@ -1,6 +1,6 @@
 import { Shuffle } from 'lucide-react';
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { AnonymousBoard } from './components/AnonymousBoard';
+import { DailyQuotesSection } from './components/DailyQuotesSection';
 import { FilterBar } from './components/FilterBar';
 import { InsightCard } from './components/InsightCard';
 import { InsightSkeleton } from './components/InsightSkeleton';
@@ -142,7 +142,7 @@ export default function App() {
             </button>
           </div>
 
-          <AnonymousBoard />
+          <DailyQuotesSection />
         </main>
 
         <footer className="py-8 mt-4 text-center">

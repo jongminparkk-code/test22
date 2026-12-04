@@ -36,8 +36,64 @@
   animation: cardFadeIn 240ms cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
+/* Sub-headline shrinks ~3pt smaller then smoothly grows larger */
+@keyframes taglineSizePulse {
+  0% {
+    transform: scale(0.8);
+  }
+  100% {
+    transform: scale(1.1);
+  }
+}
+
+.animate-tagline-pulse {
+  display: inline-block;
+  transform-origin: center center;
+  animation: taglineSizePulse 2.2s ease-in-out infinite alternate;
+}
+
+/* 1-second interval blink for "경쟁사 소식만 보기" */
+@keyframes competitorBlink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0.2;
+  }
+}
+
+.animate-competitor-blink {
+  animation: competitorBlink 1s linear infinite;
+}
+
+/* Pure CSS 3D flip card helpers (no external library) */
+.quote-perspective {
+  perspective: 1200px;
+}
+
+.quote-flipper {
+  transform-style: preserve-3d;
+  transition: transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.quote-face {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.quote-face-back {
+  transform: rotateY(180deg);
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .animate-card-in {
+  .animate-card-in,
+  .animate-tagline-pulse,
+  .animate-competitor-blink {
     animation: none;
+  }
+  .quote-flipper {
+    transition-duration: 150ms;
   }
 }

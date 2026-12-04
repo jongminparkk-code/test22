@@ -63,7 +63,7 @@ export function FilterBar({
           onClick={onToggleCompetitors}
           className="inline-flex items-center justify-between gap-3 min-h-[44px] px-4 py-2 rounded-xl bg-[#FFFFFF] border border-[#E6E2D8] hover:border-[#DF2029]/40 transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#DF2029] cursor-pointer w-full xl:w-auto"
         >
-          <span className="text-[13px] sm:text-sm font-medium text-[#2C2C28] whitespace-nowrap shrink-0">
+          <span className="text-[13px] sm:text-sm font-semibold text-[#DF2029] whitespace-nowrap shrink-0 animate-competitor-blink">
             경쟁사 소식만 보기
           </span>
           <span
